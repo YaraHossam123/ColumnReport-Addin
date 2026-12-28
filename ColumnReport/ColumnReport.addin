@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<RevitAddIns>
+	<AddIn Type="Application">
+		<Name>Columns Report</Name>
+		<Assembly>C:\Users\yarah\Desktop\KAITECH -ASS\A10\93206154-Yara Hossam Mohamed-A10\ColumnReport\ColumnReport\bin\Debug\ColumnReport.dll</Assembly>
+		<AddInId>8F1FF084-6867-494C-B752-65173A1B6D4F</AddInId>
+		<VendorId>KAITECH</VendorId>
+		<VendorDescription>KAITECH BD</VendorDescription>
+		<FullClassName>ColumnReport.App</FullClassName>
+		<Text>Columns Report</Text>
+		<VisibilityMode>AlwaysVisible</VisibilityMode>
+	</AddIn>
+</RevitAddIns>
+
